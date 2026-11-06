@@ -892,14 +892,12 @@
         zoom: 1.5,
         minZoom: 1,
         maxZoom: 6,
-        zoomControl: false,
-        attributionControl: false
+        zoomControl: false
       });
 
-      // Use CartoDB dark tiles
-      L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-        subdomains: 'abcd',
-        maxZoom: 19
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19,
+        attribution: '&copy; OpenStreetMap contributors'
       }).addTo(visitorMap);
 
       mapInitialized = true;
